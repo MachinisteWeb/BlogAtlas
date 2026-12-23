@@ -5,14 +5,12 @@ var website = {};
 	"use strict";
 
 	publics.initialisation = function (mongoose, address, callback) {
-		mongoose.Promise = global.Promise;
-		mongoose.connect(address, { useNewUrlParser: true, useUnifiedTopology: true }, function (error) {
-			if (error) {
-				console.log("La base '" + address + "' n'est pas accessible.");
-				process.kill(process.pid);
-			}
-
+		mongoose.set('strictQuery', true);
+		mongoose.connect(address).then(function () {
 			callback(mongoose);
+		}, function () {
+			console.log("La base '" + address + "' n'est pas accessible.");
+			process.kill(process.pid);
 		});
 
 		mongoose.connection.on('error', function (error) {
@@ -24,7 +22,7 @@ var website = {};
 		});
 
 		process.on('SIGINT', function () {
-			mongoose.connection.close(function () {
+			mongoose.connection.close().then(function () {
 				console.log('Déconnexion de Mongoose en raison de l\'arrêt de l\'app.');
 				process.exit(0);
 			});

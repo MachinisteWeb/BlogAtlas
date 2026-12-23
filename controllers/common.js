@@ -12,7 +12,7 @@ website.components = {};
 		var NA = this,
 			path = NA.modules.path;
 
-		NA.modules.marked = require('marked');
+		NA.modules.marked = require('marked').marked;
 		NA.modules.mongoose = require('mongoose');
 		NA.modules.redis = require('redis');
 		NA.modules.RedisStore = require('connect-redis');

@@ -61,13 +61,10 @@ module.exports = function listOfArticles(params, callback) {
 	.find(query, options)
 	.sort(sort)
 	.populate('categories')
-	.exec(function (error, temp) {
+	.exec()
+	.then(function (temp) {
 		var results = [],
 			hasCategory = false;
-
-		if (error) {
-			throw error;
-		}
 
 		for (var i = 0; i < temp.length; i++) {
 			hasCategory = false;
@@ -105,5 +102,7 @@ module.exports = function listOfArticles(params, callback) {
 		}
 
 		callback(results);
+	}, function (error) {
+		throw error;
 	});
 };

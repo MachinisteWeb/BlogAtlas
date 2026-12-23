@@ -38,7 +38,7 @@ module.exports = function markdownRender(data, marked) {
 		return '<samp>' + text + '</samp>';
 	};
 
-	data = marked(data, { renderer: renderer });
+	data = marked(data, { renderer: renderer, mangle: false });
 
 	return data;
 };

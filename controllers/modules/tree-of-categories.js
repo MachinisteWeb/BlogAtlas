@@ -3,11 +3,8 @@ module.exports = function treeOfCategories(Category, callback) {
 	Category
 	.find()
 	.sort({ type: 'asc', urn: 'asc' })
-	.exec(function (error, results) {
-		if (error) {
-			throw error;
-		}
-
+	.exec()
+	.then(function (results) {
 		function createLeaf(depth, outputs) {
 			outputs.categories = [];
 
@@ -24,5 +21,7 @@ module.exports = function treeOfCategories(Category, callback) {
 		}
 
 		callback(createLeaf(0, {}), results);
+	}, function (error) {
+		throw error;
 	});
 };

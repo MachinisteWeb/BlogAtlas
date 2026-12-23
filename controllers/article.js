@@ -104,7 +104,8 @@ website.components = {};
 				.sort({ 'dates.published': -1 })
 				.limit(20)
 				.populate('categories')
-				.exec(function (error, articles) {
+				.exec()
+				.then(function (articles) {
 					var item,
 						categories,
 						content;
@@ -137,6 +138,8 @@ website.components = {};
 					}
 
 					fs.writeFile(NA.serverPath + NA.webconfig.controllersRelativePath + common.rss.feedUrl, feed.xml("    "), function () {});
+				}, function (error) {
+					throw error;
 				});
 			}
 
@@ -159,32 +162,31 @@ website.components = {};
 							'others.markdown': data.markdown,
 							'others.published': data.published
 						}
-					}, function (error/*, numberAffected, raw*/) {
-						if (error) { throw error; }
+					}).then(function () {
 
 						function categoryFindOne (i) {
 							Category.findOne({
 								urn: data.categories[i]
-							}, function (error, document) {
-						  		if (error) {
-						  			throw error;
-						  		}
-
+							}).then(function (document) {
 								Article.updateOne({
 									urn: data.urn
 								}, {
 									$addToSet: {
 										'categories': document._id
 									}
-								}, function (error/*, numberAffected, raw*/) {
-									if (error) { throw error; }
+								}).then(function () {}, function (error) {
+									throw error;
 								});
+							}, function (error) {
+								throw error;
 							});
 						}
 
 						for (var i = 0; i < data.categories.length; i++) {
 							categoryFindOne(i);
 						}
+					}, function (error) {
+						throw error;
 					});
 
 					if (data.markdown) {
@@ -220,15 +222,14 @@ website.components = {};
 						Category
 							.find()
 							.sort({ 'urn': 1 })
-							.exec(function (error, categories) {
-								if (error) {
-									throw error;
-								}
-
+							.exec()
+							.then(function (categories) {
 								socket.emit('update-article-load-content', {
 									content: oneArticle.content,
 									categories: categories
 								});
+							}, function (error) {
+								throw error;
 							});
 					});
 				}
@@ -236,7 +237,7 @@ website.components = {};
 
 			socket.on('create-article-button', function (data) {
 				var article = new Article({
-					_id: mongoose.Types.ObjectId(),
+					_id: new mongoose.Types.ObjectId(),
 					title: data.title,
 					content: "",
 					urn: data.urn,
@@ -247,24 +248,20 @@ website.components = {};
 				});
 
 				if (session.account) {
-					article.save(function (error) {
-						if (error) {
-							throw error;
-						}
-
+					article.save().then(function () {
 						io.sockets.emit('create-article-button', data);
+					}, function (error) {
+						throw error;
 					});
 				}
 			});
 
 			socket.on('delete-article-button', function (data) {
 				if (session.account) {
-					Article.find({ urn: data.urn }).remove(function (error) {
-						if (error) {
-							throw error;
-						}
-
+					Article.deleteMany({ urn: data.urn }).then(function () {
 						io.sockets.emit('delete-article-button', data);
+					}, function (error) {
+						throw error;
 					});
 				}
 			});
