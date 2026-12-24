@@ -9,8 +9,8 @@
 			"title": "Accueil",
 			"href": "./"
 		}, {
-			"content": "Categories",
-			"title": "Categories",
+			"content": "Catégories",
+			"title": "Catégories",
 			"href": "./categories/"
 		}]
 	}

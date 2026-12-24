@@ -20,20 +20,20 @@
 			"placeHolder": "Email",
 			"errors": {
 				"empty": "Le champ email est vide.",
-				"notEmailFormat": "Le champ email est incorrecte."
+				"notEmailFormat": "Le champ email est incorrect."
 			}
 		},
 		"password": {
 			"label": "Mot de passe",
 			"placeHolder": "Mot de passe",
 			"errors": {
-				"empty": "Le champ password est vide."
+				"empty": "Le champ mot de passe est vide."
 			}
 		},
 		"submit": {
 			"label": "Connexion",
 			"errors": {
-				"badAuth": "Les email/mot de passe sont invalides."
+				"badAuth": "L'email ou le mot de passe est invalide."
 			}
 		}
 	},

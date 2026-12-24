@@ -1,7 +1,7 @@
 {
 	"classLayout": "articles-by-year",
 	"titlePage": "Liste des dates de l'année %year%",
-	"description": "Retrouver un article de l'année %month% %year%.",
+	"description": "Retrouver un article du mois de %month% de l'année %year%.",
 	"breadcrumb": {
 		"title": "Vous êtes ici :",
 		"items": [{

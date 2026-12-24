@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr-fr" class="<?= (webconfig._min) ? 'min' : '' ?>">
+<html lang="<?= common.locale ?>" class="<?= (webconfig._min) ? 'min' : '' ?>">
 	<head>
 		<meta charset="utf-8" />
 		<title><?= specific.titlePage ?></title>
@@ -9,27 +9,27 @@
 		<meta name="description" content="<?= specific.description ?>" />
 		<meta name="geo.placename" content="<?= common.placename ?>" />
 		<meta name="robots" content="<?= common.indexFollow ?>" />
-		<meta name="author" content="Bruno J. S. Lesieur">
+		<meta name="author" content="<?= common.author ?>">
 
-		<meta property="og:locale" content="fr-fr">
+		<meta property="og:locale" content="<?= common.locale ?>">
 		<meta property="og:type" content="<?= (routeParameters.view !== 'article.htm') ? 'website' : 'article' ?>">
 		<meta property="og:title" content="<?= specific.titlePage ?>">
 		<meta property="og:description" content="<?= specific.description ?>">
-		<meta property="og:author" content="Bruno J. S. Lesieur">
+		<meta property="og:author" content="<?= common.author ?>">
 		<meta property="og:url" content="<?= urlPath ?>">
-		<meta property="og:site_name" content="Quelques #ID et beaucoup de .CLASS">
+		<meta property="og:site_name" content="<?= common.logo.title ?>">
 		<? if (typeof backend !== 'undefined' && backend.article && backend.article.dates && backend.article.dates.format && backend.article.dates.format.time) { ?><meta property="og:article:published_time" content="<?= backend.article.dates.format.time.replace(/\.000/g, '-0000') ?>"><? } ?>
 		<? if (specific.image) { ?><meta property="og:image" content="<?= specific.image ?>"><? } ?>
 
 		<meta name="twitter:card" content="summary" />
-		<meta name="twitter:site" content="@ZetesEthique" />
+		<meta name="twitter:site" content="<?= common.twitterSite ?>" />
 		<meta name="twitter:title" content="<?= specific.titlePage ?>" />
 		<meta name="twitter:description" content="<?= specific.description ?>" />
 		<? if (specific.image) { ?><meta name="twitter:image" content="<?= specific.image ?>"><? } ?>
 
 		<link rel="canonical" href="<?= urlPath ?>" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-		<link rel="alternate" type="application/rss+xml" title="Quelques #ID et beaucoup de .CLASS" href="<?= urlBasePath ?><?= common.rss.feedUrl ?>" />
+		<link rel="alternate" type="application/rss+xml" title="<?= common.rss.title ?>" href="<?= urlBasePath ?><?= common.rss.feedUrl ?>" />
 
 		<? if (webconfig._min) { ?>
 		<link rel="stylesheet" type="text/css" href="stylesheets/common.<?= webconfig.version ?>.min.css" />

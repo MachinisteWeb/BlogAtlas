@@ -14,8 +14,8 @@
 			"href": "./recherche/"
 		},
 		{
-			"content": "Aucun résultats",
-			"title": "Aucun résultats",
+			"content": "Aucun résultat",
+			"title": "Aucun résultat",
 			"href": "./recherche/?query=%search%"
 		}]
 	},
@@ -33,7 +33,7 @@
 	},
 	"articles": {
 		"title": "%nbr% résultat%moreOne% trouvé%moreOne% pour la recherche « %search% »",
-		"titleNoSearch": "Aucun résultats trouvés",
-		"noArticle": "Aucun résultats trouvé pour la recherche « %search% »."
+		"titleNoSearch": "Aucun résultat trouvé",
+		"noArticle": "Aucun résultat trouvé pour la recherche « %search% »."
 	}
 }

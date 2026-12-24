@@ -12,33 +12,33 @@
 					<? } ?>
 
 					<aside class="share-buttons">
-						<a class="share-btn share-btn-branded share-btn-twitter" href="https://www.twitter.com/intent/tweet?text=<?- backend.article.title ?>&amp;url=<?- urlBasePath + common.articles.readMore.href.replace(/%urn%/g, backend.article.urn).slice(1) ?>&amp;via=ZetesEthique" title="<?= common.shareOn.share + ' ' + common.shareOn.on ?> Twitter">
+						<a class="share-btn share-btn-branded share-btn-twitter" href="https://www.twitter.com/intent/tweet?text=<?- backend.article.title ?>&amp;url=<?- urlBasePath + common.articles.readMore.href.replace(/%urn%/g, backend.article.urn).slice(1) ?>&amp;via=<?= common.shareOn.via ?>" title="<?= common.shareOn.share + ' ' + common.shareOn.on ?> <?= common.shareOn.networks.twitter ?>">
 							<span class="fa fa-twitter"></span>
-							<span class="share-btn-text">Twitter</span>
+							<span class="share-btn-text"><?- common.shareOn.networks.twitter ?></span>
 						</a>
-						<a class="share-btn share-btn-branded share-btn-facebook" href="https://www.facebook.com/sharer/sharer.php?u=<?- urlBasePath + common.articles.readMore.href.replace(/%urn%/g, backend.article.urn).slice(1) ?>" title="<?= common.shareOn.share + ' ' + common.shareOn.on ?> Facebook">
+						<a class="share-btn share-btn-branded share-btn-facebook" href="https://www.facebook.com/sharer/sharer.php?u=<?- urlBasePath + common.articles.readMore.href.replace(/%urn%/g, backend.article.urn).slice(1) ?>" title="<?= common.shareOn.share + ' ' + common.shareOn.on ?> <?= common.shareOn.networks.facebook ?>">
 							<span class="fa fa-facebook"></span>
-							<span class="share-btn-text">Facebook</span>
+							<span class="share-btn-text"><?- common.shareOn.networks.facebook ?></span>
 						</a>
-						<a class="share-btn share-btn-branded share-btn-linkedin" href="https://www.linkedin.com/shareArticle?url=<?- urlBasePath + common.articles.readMore.href.replace(/%urn%/g, backend.article.urn).slice(1) ?>" title="<?= common.shareOn.share + ' ' + common.shareOn.on ?> LinkedIn">
+						<a class="share-btn share-btn-branded share-btn-linkedin" href="https://www.linkedin.com/shareArticle?url=<?- urlBasePath + common.articles.readMore.href.replace(/%urn%/g, backend.article.urn).slice(1) ?>" title="<?= common.shareOn.share + ' ' + common.shareOn.on ?> <?= common.shareOn.networks.linkedin ?>">
 							<span class="fa fa-linkedin"></span>
-							<span class="share-btn-text">LinkedIn</span>
+							<span class="share-btn-text"><?- common.shareOn.networks.linkedin ?></span>
 						</a>
-						<a class="share-btn share-btn-branded share-btn-viadeo" href="http://www.viadeo.com/shareit/share/?url=<?- urlBasePath + common.articles.readMore.href.replace(/%urn%/g, backend.article.urn).slice(1) ?>" title="<?= common.shareOn.share + ' ' + common.shareOn.on ?> Viadeo">
+						<a class="share-btn share-btn-branded share-btn-viadeo" href="http://www.viadeo.com/shareit/share/?url=<?- urlBasePath + common.articles.readMore.href.replace(/%urn%/g, backend.article.urn).slice(1) ?>" title="<?= common.shareOn.share + ' ' + common.shareOn.on ?> <?= common.shareOn.networks.viadeo ?>">
 							<span class="fa fa-viadeo"></span>
-							<span class="share-btn-text">Viadeo</span>
+							<span class="share-btn-text"><?- common.shareOn.networks.viadeo ?></span>
 						</a>
-						<a class="share-btn share-btn-branded share-btn-pinterest" href="https://www.pinterest.com/pin/create/button/?url=<?- urlBasePath + common.articles.readMore.href.replace(/%urn%/g, backend.article.urn).slice(1) ?>&media=<?= specific.image ?>&description=<?- backend.article.title ?>" title="<?= common.shareOn.share + ' ' + common.shareOn.on ?> Pinterest">
+						<a class="share-btn share-btn-branded share-btn-pinterest" href="https://www.pinterest.com/pin/create/button/?url=<?- urlBasePath + common.articles.readMore.href.replace(/%urn%/g, backend.article.urn).slice(1) ?>&media=<?= specific.image ?>&description=<?- backend.article.title ?>" title="<?= common.shareOn.share + ' ' + common.shareOn.on ?> <?= common.shareOn.networks.pinterest ?>">
 							<span class="fa fa-pinterest"></span>
-							<span class="share-btn-text">Pinterest</span>
+							<span class="share-btn-text"><?- common.shareOn.networks.pinterest ?></span>
 						</a>
-						<a class="share-btn share-btn-email" href="mailto:?subject=<?- backend.article.title ?>&amp;body=<?- urlBasePath + common.articles.readMore.href.replace(/%urn%/g, backend.article.urn).slice(1) ?>" title="<?= common.shareOn.share + ' ' + common.shareOn.by ?> Email">
+						<a class="share-btn share-btn-email" href="mailto:?subject=<?- backend.article.title ?>&amp;body=<?- urlBasePath + common.articles.readMore.href.replace(/%urn%/g, backend.article.urn).slice(1) ?>" title="<?= common.shareOn.share + ' ' + common.shareOn.by ?> <?= common.shareOn.networks.email ?>">
 							<span class="fa fa-envelope"></span>
-							<span class="share-btn-text">Email</span>
+							<span class="share-btn-text"><?- common.shareOn.networks.email ?></span>
 						</a>
 						<a class="share-btn share-btn-more" href="https://www.addtoany.com/share_save?linkurl=<?- urlBasePath + common.articles.readMore.href.replace(/%urn%/g, backend.article.urn).slice(1) ?>" title="<?= common.shareOn.share ?>">
 							<span class="fa fa-share-alt"></span>
-							<span class="share-btn-text">Partager</span>
+							<span class="share-btn-text"><?- common.shareOn.share ?></span>
 						</a>
 					</aside>
 
@@ -52,7 +52,7 @@
 							<a href="<?- common.listDate.linkMonth.href.replace(/%year%/g, fullYear).replace(/%month%/g, month) ?>" title="<?- common.listDate.linkMonth.title.replace(/%year%/g, fullYear).replace(/%month%/g, fullMonth) ?>"><span class="fa fa-clock-o" aria-hidden="true"></span> <time datetime="<?= backend.article.dates.format.time ?>"><?- backend.article.dates.format.string ?></time></a>
 						</div>
 						<div class="comments">
-							<a href="<?- common.articles.readMore.href.replace(/%urn%/g, backend.article.urn) ?>#disqus" title="<?- backend.article.title.replace(/<\/?span>/g, '') ?>"><span class="fa fa-comment-o"></span> <span class="disqus-comment-count" data-disqus-identifier="<?= backend.article.urn ?>">0 <?- common.comments.commentSimple ?></span></a>
+							<a href="<?- common.articles.readMore.href.replace(/%urn%/g, backend.article.urn) ?>#disqus" title="<?- backend.article.title.replace(/<\/?span>/g, '') ?>"><span class="fa fa-comment-o"></span> <span class="disqus-comment-count" data-disqus-identifier="<?= backend.article.urn ?>"><?- common.comments.defaultCount ?> <?- common.comments.commentSimple ?></span></a>
 						</div>
 						<div class="text">
 							<?- backend.article.content ?>
@@ -82,8 +82,8 @@
 								</form>
 							<? } else { ?>
 								<figure>
-									<img src="media/images/404.png" alt="You found a dead Link" width="265" height="120" style="max-width: 100%;">
-									<figcaption>You found a dead Link!</figcaption>
+									<img src="<?= common.error404.image.src ?>" alt="<?= common.error404.image.alt ?>" width="<?= common.error404.image.width ?>" height="<?= common.error404.image.height ?>" style="max-width: 100%;">
+									<figcaption><?- common.error404.image.caption ?></figcaption>
 								</figure>
 							<? } ?>
 						</section>

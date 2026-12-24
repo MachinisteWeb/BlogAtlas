@@ -364,7 +364,7 @@ function googleTranslateElementInit() {
 
 			// Image part.
 			$comment.before(
-				$('<input type="text" class="field-image like-h1" placeholder="Lien Image">').val($image.attr("content"))
+				$('<input type="text" class="field-image like-h1" placeholder="Lien de l\'image">').val($image.attr("content"))
 			).css("display", "none");
 
 			// Script part.

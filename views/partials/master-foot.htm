@@ -1,14 +1,14 @@
 		<? if (webconfig._min) { ?>
-		<script id="channel" data-channel="NodeAtlas/Aide" data-label="Chater en direct" type="text/javascript" src="javascripts/common.<?= webconfig.version ?>.min.js"></script>
+		<script id="channel" data-channel="<?= common.chat.channel ?>" data-label="<?= common.chat.label ?>" type="text/javascript" src="javascripts/common.<?= webconfig.version ?>.min.js"></script>
 		<? } else { ?>
 		<script type="text/javascript" src="javascripts/components/extended-format-date.js"></script>
-		<script id="channel" data-channel="NodeAtlas/Aide" data-label="Chater en direct" type="text/javascript" src="javascripts/common.js"></script>
+		<script id="channel" data-channel="<?= common.chat.channel ?>" data-label="<?= common.chat.label ?>" type="text/javascript" src="javascripts/common.js"></script>
 		<? } ?>
 		<? if ((typeof backend !== 'undefined' && backend.article && backend.article.script) || (typeof session !== 'undefined' && session.account)) { ?>
 			<script class="script" type="text/javascript"><?- (typeof backend !== 'undefined' && backend.article && backend.article.script) ? backend.article.script : "" ?></script>
 		<? } ?>
 		<div class="language-selection">
-			<p>Lire dans une autre langue</p>
+			<p><?- common.languageSelection ?></p>
 			<div id="google_translate_element"></div>
 		</div>
 	</body>

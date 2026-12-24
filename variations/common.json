@@ -1,19 +1,36 @@
 {
+	"locale": "fr-fr",
+	"author": "Bruno J. S. Lesieur",
+	"twitterSite": "@ZetesEthique",
 	"placename": "Annecy, Haute-Savoie, France",
 	"indexFollow": "index, follow",
-	"javascriptDisable": "Votre JavaScript est désactivé aussi toutes les fonctionalités de ce site ne seront pas disponibles.",
+	"javascriptDisable": "Votre JavaScript est désactivé, donc toutes les fonctionnalités de ce site ne seront pas disponibles.",
 	"permalink": "Permalien :",
 	"shareOn": {
 		"on": "sur",
 		"by": "par",
-		"share": "Partager"
+		"share": "Partager",
+		"via": "ZetesEthique",
+		"networks": {
+			"twitter": "Twitter",
+			"facebook": "Facebook",
+			"linkedin": "LinkedIn",
+			"viadeo": "Viadeo",
+			"pinterest": "Pinterest",
+			"email": "Email"
+		}
 	},
+	"chat": {
+		"channel": "NodeAtlas/Aide",
+		"label": "Chatter en direct"
+	},
+	"languageSelection": "Lire dans une autre langue",
 	"skipLink": {
 		"title": "Accès aux sections",
 		"items": [
 			{
-				"content": "Allez en corps de page",
-				"title": "Allez en corps de page",
+				"content": "Allez au corps de page",
+				"title": "Allez au corps de page",
 				"href": "#content"
 			},
 			{
@@ -22,8 +39,8 @@
 				"href": "#menu"
 			},
 			{
-				"content": "Allez au crédits",
-				"title": "Allez au au crédits",
+				"content": "Allez aux crédits",
+				"title": "Allez aux crédits",
 				"href": "#footer"
 			}
 		]
@@ -35,7 +52,7 @@
 	},
 	"aboutSite": {
 		"title": "Bienvenue",
-		"content": "Ce blog est majoritairement consacré au JavaScript que ce soit côté client avec Vanilla.js ou côté serveur avec Node.js. Côté Front, on parle d'astuces et réflexions autour des bonnes pratiques HTML5, CSS3, et JavaScript. Côté serveur, on parle de Node.js et de son écosystème npm. Le site traite également de tous types d'articles touchant de près ou de loin à la webosphère avec esprit critique !"
+		"content": "Ce blog est majoritairement consacré au JavaScript, que ce soit côté client avec Vanilla.js ou côté serveur avec Node.js. Côté Front, on parle d'astuces et de réflexions autour des bonnes pratiques HTML5, CSS3 et JavaScript. Côté serveur, on parle de Node.js et de son écosystème npm. Le site traite également de tous types d'articles touchant de près ou de loin à la webosphère avec esprit critique !"
 	},
 	"aboutAuthor": {
 		"title": "À propos de l'auteur",
@@ -45,7 +62,7 @@
 			"width": "96",
 			"height": "96"
 		},
-		"content": "Bonjour, je suis Bruno Lesieur, sceptique rationnel et architecte web. Intégrateur JavaScript (HTML / CSS / ES / Vue) ou encore développeur Node.js ; appelez moi comme vous le voulez mais sachez que je suis très friand de performance web, de Responsive Web Design, d'accessibilité web, de bonnes pratiques, de techniques et d'outils de gestion web, de factorisation et d'automatisation, de partage et casse-tête en tout genre ainsi que de la méthode Zététique !"
+		"content": "Bonjour, je suis Bruno Lesieur, sceptique rationnel et architecte web. Intégrateur JavaScript (HTML / CSS / ES / Vue) ou encore développeur Node.js ; appelez-moi comme vous le voulez mais sachez que je suis très friand de performance web, de Responsive Web Design, d'accessibilité web, de bonnes pratiques, de techniques et d'outils de gestion web, de factorisation et d'automatisation, de partage et de casse-tête en tout genre ainsi que de la méthode Zététique !"
 	},
 	"breadcrumb": {
 		"title": "Où êtes-vous ?"
@@ -93,7 +110,14 @@
 	},
 	"error404": {
 		"title": "Erreur 404",
-		"content": "Cette page n'existe pas."
+		"content": "Cette page n'existe pas.",
+		"image": {
+			"src": "media/images/404.png",
+			"alt": "You found a dead Link!",
+			"caption": "You found a dead Link!",
+			"width": "265",
+			"height": "120"
+		}
 	},
 	"copyright": "©2012-2017 <a href=\"http://www.lesieur.name/\" title=\"Site de Bruno Lesieur, Développeur web spécialiste Front-End / Node.js\">Lesieur.name</a>",
 	"engine": "Site développé en <a href=\"http://nodejs.org/\" title=\"Node.js, le moteur JavaScript côté serveur\">Node.js</a> avec <a href=\"https://node-atlas.js.org/\" title=\"Le Framework node.js NodeAtlas\">NodeAtlas</a>",
@@ -131,15 +155,16 @@
 	},
 	"comments": {
 		"title": "Nombre de commentaires",
+		"defaultCount": "0",
 		"commentSimple": "commentaire<ins data-ins=\"s\"></ins>",
 		"commentMultiple": "commentaire<ins data-ins=\"s\">s</ins>",
 		"commentSentence": "Aller aux commentaires"
 	},
 	"categories": {
-		"title": "Toutes les categories",
+		"title": "Toutes les catégories",
 		"title2": "Catégorisé dans",
 		"link": {
-			"title": "Tous les articles de la categorie",
+			"title": "Tous les articles de la catégorie",
 			"href": "./categories/%urn%/"
 		}
 	},

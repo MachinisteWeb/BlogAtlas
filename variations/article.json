@@ -1,7 +1,7 @@
 {
 	"classLayout": "article",
-	"titlePage": "Cette article n'existe pas",
-	"description": "Cette article n'existe pas.",
+	"titlePage": "Cet article n'existe pas",
+	"description": "Cet article n'existe pas.",
 	"breadcrumb": {
 		"title": "Vous êtes ici :",
 		"items": [
@@ -19,7 +19,7 @@
 	},
 	"noArticle": {
 		"noArticle": "Aucun article à cette adresse",
-		"createOne": "Créez en un en choisissant un titre ci-dessous !",
+		"createOne": "Créez-en un en choisissant un titre ci-dessous !",
 		"createArticle": {
 			"title": {
 				"label": "Titre",

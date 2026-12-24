@@ -17,7 +17,7 @@
 										</time></a>
 									</div>
 									<div class="comments">
-										<a href="<?- common.articles.readMore.href.replace(/%urn%/g, backend.articles[i].urn) ?>#disqus" title="<?- backend.articles[i].title.replace(/<\/?span>/g, '') ?>"><span class="fa fa-comment-o" aria-hidden="true"></span> <span class="disqus-comment-count" data-disqus-identifier="<?= backend.articles[i].urn ?>">0 <?- common.comments.commentSimple ?></span></a>
+										<a href="<?- common.articles.readMore.href.replace(/%urn%/g, backend.articles[i].urn) ?>#disqus" title="<?- backend.articles[i].title.replace(/<\/?span>/g, '') ?>"><span class="fa fa-comment-o" aria-hidden="true"></span> <span class="disqus-comment-count" data-disqus-identifier="<?= backend.articles[i].urn ?>"><?- common.comments.defaultCount ?> <?- common.comments.commentSimple ?></span></a>
 									</div>
 									<div class="text">
 										<?- backend.articles[i].content ?>

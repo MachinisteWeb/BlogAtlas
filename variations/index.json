@@ -15,5 +15,19 @@
 	"articles": {
 		"title": "Liste des derniers articles",
 		"noArticle": "Aucun article."
+	},
+	"moreArticles": {
+		"title": "Plus d'articles",
+		"or": "ou",
+		"byDate": {
+			"href": "./archives/",
+			"title": "Plus d'articles par date",
+			"content": "par date"
+		},
+		"byCategory": {
+			"href": "./categories/",
+			"title": "Plus d'articles par catégorie",
+			"content": "par catégorie"
+		}
 	}
 }
